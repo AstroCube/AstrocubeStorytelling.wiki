@@ -1,0 +1,5 @@
+Contiene cuatro generadores de oxígeno, basados en un sistema diseñado por la NASA y perfeccionado por _PixelJam_ que fue utilizado en el 2007 por primera vez en la _Estación Espacial Internacional_. Este sistema recibe el nombre de **_Oxygen Generation System_** (OGS por sus siglas en inglés) que consiste básicamente en una máquina que mediante procesos químicos convierte agua que ya no es útil en S.T.E.L.L.A en el tan preciado oxígeno necesario para todos los tripulantes. En este caso, la totalidad de agua proviene de las distintas grietas en el espacio-tiempo.
+
+En los extremos, coincide con ocho _**gravitomagentómetros**_ que se encargan de mantener una gravedad muy similar a la de la tierra en todo Centauri. Esta técnica de gravitación inducida fue desarrollada por la NASA en conjunto con Pixeljam Corporation.
+
+**_¿Sabías qué?:_** Ni la gravedad ni el OGS tienen efecto dentro de cada uno de los portales y esta depende del lugar al que te teletransportes, eso significa que si alguien va a algún lugar equivocado puede morir por falta de oxígeno.
