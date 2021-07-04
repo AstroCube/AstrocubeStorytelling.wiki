@@ -1,0 +1,5 @@
+Centauri es una grieta en el espacio-tiempo, que permite a cualquier persona en ella viajar por distintos agujeros Inter-dimensionales a diferentes lugares en el tiempo. Sin embargo, cuenta con cierta inestabilidad, lo que hace que distintos objetos se intercedan entre sí constantemente. Tomando como un ejemplo ridículo, se puede ver a un ovni abduciendo un coliseo griego.
+
+Poco tiempo después de que **_Project Astrocube_** hiciera su primera incursión en Alfa Centauri, creó una pequeña estación espacial llamada **_Stella_**, que se encarga de unir los distintos portales generados por la grieta y permitir a los tripulantes llegar a ellos de manera rápida.
+
+**Dato curioso:** Las lineas de tiempo originales que remitían al pasado no se ven afectadas por las acciones de las personas que ingresen a través de ellas en Centauri. La naturaleza de la grieta hace que se cree una nueva linea de tiempo dedicada. Por ende, no puedes detener la Segunda Guerra Mundial volviendo desde Centauri.
