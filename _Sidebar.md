@@ -5,6 +5,7 @@
 * [Proyecto Astrocube](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Proyecto-Astrocube)
 * [P.E.R.S.E.U.S](https://github.com/AstroCube/AstrocubeStorytelling/wiki/P.E.R.S.E.U.S)
 * [PixelJam](https://github.com/AstroCube/AstrocubeStorytelling/wiki/PixelJam)
+* [Nino Gasanov: La dama de hierro](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Nino-Gasanov:-La-dama-de-hierro)
 
 ### Centauri's Handbook
 
