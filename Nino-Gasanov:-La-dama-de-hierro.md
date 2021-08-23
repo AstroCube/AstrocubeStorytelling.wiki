@@ -28,7 +28,7 @@ Nino, habiéndose enterado de lo que buscaba el viejo para ella, decidió dejar 
 
 Unos cuantos meses después de encontrar la carta, mientras Nino atendía el bar, se dio cuenta de que todas las enseñanzas “estratégicas” del viejo, podrían beneficiar a muchas personas, más que a ella misma si les daba un buen uso, y tarde o temprano decidió darle una oportunidad al **Proyecto Astrocube**.
 
-Una vez adentro y con el emblema de la familia Carranza, Nino fue acogida con gran cariño una vez contó lo que sucedió con el viejo. Con el entrenamiento adecuado y las estrategias del viejo en mente, Nino terminó en muy poco tiempo siendo una de las reclutas estrella de su programa de entrenamiento_** P.E.R.S.E.U.S.**_
+Una vez adentro y con el emblema de la familia Carranza, Nino fue acogida con gran cariño una vez contó lo que sucedió con el viejo. Con el entrenamiento adecuado y las estrategias del viejo en mente, Nino terminó en muy poco tiempo siendo una de las reclutas estrella de su programa de entrenamiento _P.E.R.S.E.U.S._
 
 Hoy en día, Nino carga con un tatuaje que trae una de las enseñanzas más importantes del viejo: “Cualquier persona tiene su propia forma de brillar. Cualquier persona puede transformarse de un cero a un uno, y de un uno a un cien, un paso a la vez…” Este tatuaje viene marcado marcado en letra curva: **“Step! zero to one”**
 
