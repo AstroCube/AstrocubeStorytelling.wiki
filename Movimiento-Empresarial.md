@@ -1,0 +1,3 @@
+El PPGE dirigido por Akira Shinomiya es el encargado de dotar de protección a “los dos grandes” durante su viaje a Centauri. Por esta razón, se formó una relación de confianza entre Andrés, Nino y Akira, siendo la última quien aportaba sus conocimientos en Judo para los ya entrenados miembros estrella de P.E.R.S.E.U.S.
+
+Durante el tiempo en que Akira dirige su programa de seguridad, el equipo de Astrocube fija una fecha para lo que los medios definen como “La gran expedición”, exactamente, el 31 de diciembre del 2017.
