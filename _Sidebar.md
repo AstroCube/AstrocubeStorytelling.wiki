@@ -10,9 +10,9 @@
 
 ### La gran expedición
 
-* La gran expedición
-* Movimiento empresarial
-* El día 0
+* [La gran expedición](https://github.com/AstroCube/AstrocubeStorytelling/wiki/La-gran-expedición)
+* [Movimiento empresarial](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Movimiento-Empresarial)
+* [El día 0](https://github.com/AstroCube/AstrocubeStorytelling/wiki/El-d%C3%ADa-0)
 
 ### Centauri's Handbook
 
