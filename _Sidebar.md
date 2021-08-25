@@ -3,7 +3,7 @@
 * [¿Por qué una narrativa digital?](https://github.com/AstroCube/AstrocubeStorytelling/wiki)
 * [Prólogo](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Prólogo)
 * [Proyecto Astrocube](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Proyecto-Astrocube)
-* [P.E.R.S.E.U.S](https://github.com/AstroCube/AstrocubeStorytelling/wiki/P.E.R.S.E.U.S)
+* [P.E.R.S.E.U.S](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Andrés-Ramirez:-Perseo)
 * [PixelJam](https://github.com/AstroCube/AstrocubeStorytelling/wiki/PixelJam)
 * [Nino Gasanov: La dama de hierro](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Nino-Gasanov:-La-dama-de-hierro)
 * [Akira Shinomiya: Escudo de Astrocube](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Akira-Shinomiya:-Escudo-de-Astrocube)
