@@ -1,19 +1,19 @@
 Como se mencionó en algún momento de la historia de Akira, la relación entre Francesca y Joaquín la iba dejando de lado. Inclusive el día de su cumpleaños, el _**31 de diciembre**_, justo el mismo día en que se realizaría la gran expedición, Joaquín dedicaba la mayor parte de su tiempo a Astrocube y por supuesto a Francesca. No obstante, lo que sucedió este día quedó escrito en puño y letra por la misma Akira en su bitácora.
 
 
-_31 de diciembre del año 2017, justo a tiempo para mi cumpleaños número 22. Todo se encuentra de maravilla, aunque realmente quisiera que Joaquín pasara más tiempo conmigo. Hoy en día solo tiene ojos para Francesca.
+_31 de diciembre del año 2017, justo a tiempo para mi cumpleaños número 22. Todo se encuentra de maravilla, aunque realmente quisiera que Joaquín pasara más tiempo conmigo. Hoy en día solo tiene ojos para Francesca._
 
-Son las 10 de la noche, el lanzamiento se programó para partir justo con el año nuevo en Cabo Cañaveral, Nino y Andrés estuvieron conversando hace poco conmigo sobre que esperan descubrir en Centauri. Nino fue bastante soñadora y me habló acerca de pequeñas partículas que pudieran multiplicar el agua, mientras que Andrés no piensa que realmente exista algo más que escombros.
+_Son las 10 de la noche, el lanzamiento se programó para partir justo con el año nuevo en Cabo Cañaveral, Nino y Andrés estuvieron conversando hace poco conmigo sobre que esperan descubrir en Centauri. Nino fue bastante soñadora y me habló acerca de pequeñas partículas que pudieran multiplicar el agua, mientras que Andrés no piensa que realmente exista algo más que escombros._
 
-Justo en este momento quiero estar junto a los que más quiero para ver el gran progreso de este proyecto. Supongo que citaré a mis padres en la sala de control para ver el lanzamiento junto a Joaquín y Francesca.
+_Justo en este momento quiero estar junto a los que más quiero para ver el gran progreso de este proyecto. Supongo que citaré a mis padres en la sala de control para ver el lanzamiento junto a Joaquín y Francesca._
 
-…
+_…_
 
-…
+_…_
 
-La puerta de la sala de control está semi-abierta, eso supone que debe haber alguien adentro…
+_La puerta de la sala de control está semi-abierta, eso supone que debe haber alguien adentro…_
 
-En la nota final, se ve un gran punzón al final. Las grabaciones de seguridad de la base de Cabo Cañaveral no mostraron mucho, pero lo suficiente para entender que Akira había entrado y visto a Joaquín y a Francesca a punto de besarse. Entre algunos manoteos y el intento de calmar a Akira, ella sale corriendo del centro de control despavoridamente sin saber que hacer._
+_En la nota final, se ve un gran punzón al final. Las grabaciones de seguridad de la base de Cabo Cañaveral no mostraron mucho, pero lo suficiente para entender que Akira había entrado y visto a Joaquín y a Francesca a punto de besarse. Entre algunos manoteos y el intento de calmar a Akira, ella sale corriendo del centro de control despavoridamente sin saber qué hacer._
 
 **Grabación de los embalajes de carga del cohete, 11:40 PM:**
 
