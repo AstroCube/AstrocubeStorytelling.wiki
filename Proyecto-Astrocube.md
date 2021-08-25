@@ -14,7 +14,7 @@ Una vez Gregory se enterara acerca de lo sucedido, publicaría rápidamente art�
 
 ### 7 de julio de 2013 
 
-En poco tiempo salió a flote una nueva organización liderada Poor Joaquín Carranza, llamada **PixelJam** y creada con el fin exclusivo de superar todas las brechas burocráticas y aumentar la efectividad de las instituciones espaciales tradicionales, además de investigar y dar solución a la controversia de Centauri. **_Francesca Monoceros_**, siendo la más nueva del equipo de _**Pixel Jam**_, en medio de su investigación exhaustiva por descubrir que sucedió aquel 24 de septiembre, enfoca su atención en el lugar donde debía estar la constelación **_Alfa Centauri_**, que hace parte del sistema de estrellas **_Rigel Kentaurus_**.
+En poco tiempo salió a flote una nueva organización liderada por Joaquín Carranza, llamada **PixelJam** y creada con el fin exclusivo de superar todas las brechas burocráticas y aumentar la efectividad de las instituciones espaciales tradicionales, además de investigar y dar solución a la controversia de Centauri. **_Francesca Monoceros_**, siendo la más nueva del equipo de _**Pixel Jam**_, en medio de su investigación exhaustiva por descubrir que sucedió aquel 24 de septiembre, enfoca su atención en el lugar donde debía estar la constelación **_Alfa Centauri_**, que hace parte del sistema de estrellas **_Rigel Kentaurus_**.
 
 ### 10 de noviembre de 2014 
 
