@@ -4,7 +4,7 @@ Luis Alejandro Carranza, es un miembro de la familia Carranza, fundadores de la 
 
 Se dice que, en un momento destinado de la historia del país, el 70% del capital estaba distribuido en esta familia. Siendo esta riqueza lo suficiente para mantener a la nación por generaciones, en 2007 Luis fallece debido a un tumor canceroso en su sistema nervioso, por lo que, más del 80% de su herencia queda en manos de los remanentes de su linaje, siendo su ultimo heredero una persona quien cualquiera diría que es cualquier cosa menos alguien que tiene en sus arcas la economía de medio Argentina, _**Joaquín Carranza**_.
 
-### 17 de septiembre de 2007
+### 07 de enero del 2011
 
 Este chico, siendo huérfano junto con su hermana y criado por su abuela, que está bastante cerca de entrar a un estado senil, decide invertir en lo único que le habían inculcado sus padres antes de morir: Educación.
 
@@ -12,14 +12,14 @@ Decidió inscribirse en la Universidad más prestigiosa de Italia junto a su her
 
 Con el tiempo, Francesca entraría en razón y lamentaría haber perdido a una persona como Joaquín de su lado, a quien ella indiscutiblemente en un futuro imposible lo vería como "el amor de su vida".
 
-### 7 de enero de 2011
+### 10 de febrero del 2013
 
-Poco tiempo después de graduarse, Joaquín tuvo que volver a Argentina junto a su hermana debido al inminente fallecimiento de su abuela, y debido a la presión de ser él heredero del imperio familiar, el sueño de volver a Italia se volvió imposible para él y su hermana.
+Poco tiempo antes, Joaquín tuvo que volver a Argentina junto a su hermana debido al inminente fallecimiento de su abuela, y debido a la presión de ser él heredero del imperio familiar, el sueño de volver a Italia se volvió imposible para él y su hermana.
 No obstante, para Joaquín, _**Francesca**_ fue una persona muy importante, y decidió seguir sus pasos, pero a su manera.
 
 Estando su abuelo totalmente desaparecido del mapa, Joaquín ya no tendría familia cercana mas que su hermana, lo que teóricamente le daría "vía libre" para hacer lo que quisiera a su antojo, pero lo que no esperaba es que un matrimonio arreglado entre su padre y la una de las familias más importantes para los negocios de los Carranza lo terminaría arrastrando a una relación que él nunca quizo tener.
 
-### 6 de octubre de 2012
+### 15 de noviembre del 2015
 
 En busca de poner en práctica lo aprendido por su carrera, se enteró sobre un acontecimiento mundial que estaba sacudiendo a toda la población. Al parecer dos asteroides se habían estrellado en el espacio, generando una grieta interespacial, algo que ninguna de las agencias espaciales existentes en la actualidad habría imaginado.
 
