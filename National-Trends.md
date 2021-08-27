@@ -36,7 +36,7 @@ Justo en este instante, la voz de Akira se quebró y agachó un poco su mentón.
 
 Akira, rápidamente se reincorporó y terminó su frase.
 
-_Ahora que tu y yo somos libres, entiendo que ella es el amor de tu vida, así que, Francesca y tu pueden estar juntos sin ningún remordimiento… Así mismo yo no guardaré en mi corazón rencor contra ninguno de los dos y daré lo mejor de mi para aportar a la misión… _
+_Ahora que tu y yo somos libres, entiendo que ella es el amor de tu vida, así que, Francesca y tu pueden estar juntos sin ningún remordimiento… Así mismo yo no guardaré en mi corazón rencor contra ninguno de los dos y daré lo mejor de mi para aportar a la misión…_
 
 Akira soltó un leve suspiro
 
