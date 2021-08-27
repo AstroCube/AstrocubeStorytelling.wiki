@@ -1,7 +1,7 @@
 Como se mencionó en algún momento de la historia de Akira, la relación entre Francesca y Joaquín la iba dejando de lado. Inclusive el día de su cumpleaños, el _**31 de diciembre**_, justo el mismo día en que se realizaría la gran expedición, Joaquín dedicaba la mayor parte de su tiempo a Astrocube y por supuesto a Francesca. No obstante, lo que sucedió este día quedó escrito en puño y letra por la misma Akira en su bitácora.
 
 
-_31 de diciembre del año 2017, justo a tiempo para mi cumpleaños número 22. Todo se encuentra de maravilla, aunque realmente quisiera que Joaquín pasara más tiempo conmigo. Hoy en día solo tiene ojos para Francesca._
+_31 de diciembre del año 2019, justo a tiempo para mi cumpleaños número 22. Todo se encuentra de maravilla, aunque realmente quisiera que Joaquín pasara más tiempo conmigo. Hoy en día solo tiene ojos para Francesca._
 
 _Son las 10 de la noche, el lanzamiento se programó para partir justo con el año nuevo en Cabo Cañaveral, Nino y Andrés estuvieron conversando hace poco conmigo sobre que esperan descubrir en Centauri. Nino fue bastante soñadora y me habló acerca de pequeñas partículas que pudieran multiplicar el agua, mientras que Andrés no piensa que realmente exista algo más que escombros._
 
