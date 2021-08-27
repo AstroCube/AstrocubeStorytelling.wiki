@@ -1,4 +1,4 @@
-_**Nino Gasanov**_, mujer, 24 años (2021). Nació el 20 de octubre del 1997. Creció en Tiflis, capital de Georgia. Su madre, de descendencia musulmán, y su padre, también de origen Caucásico, la criaron como una niña de casa, bajo muchos dogmas “machistas” y el miedo que azotaba la región en general debido a la tensión _causada por los soviéticos y el conflicto en el medio oriente._
+_**Nino Gasanov**_, mujer, 24 años (2020). Nació el 20 de octubre del 1993. Creció en Tiflis, capital de Georgia. Su madre, de descendencia musulmán, y su padre, también de origen Caucásico, la criaron como una niña de casa, bajo muchos dogmas “machistas” y el miedo que azotaba la región en general debido a la tensión _causada por los soviéticos y el conflicto en el medio oriente._
 
 Desde muy pequeña, fue considerada como una niña **_“normal”_**, sin ningún talento en especifico y con un amor inigualable por las ayudar a otros. No obstante, constantemente se veía presionada por su familia por ser el prospecto de mujer ideal, independiente y autónoma pero hogareña y fiel, cosa que cada vez le cortaba las pocas alas que tenía.
 
