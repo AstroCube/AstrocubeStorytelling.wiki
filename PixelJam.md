@@ -2,7 +2,7 @@
 
 Luis Alejandro Carranza, es un miembro de la familia Carranza, fundadores de la élite más poderosa y reconocida en Argentina. Padre viudo de dos hijos, Joaquín y Ana María Carranza. Su familia ha tenido un gran protagonismo en el mundo empresarial y político de su país. Creando un vasto imperio empresarial, especialmente en el sector petrolero, la familia Carranza es mayormente conocida como los pioneros de la Economía de Argentina.
 
-Se dice que, en un momento destinado de la historia del país, el 70% del capital estaba distribuido en esta familia. Siendo esta riqueza lo suficiente para mantener a la nación por generaciones, en 2007 Luis fallece debido a un tumor canceroso en su sistema nervioso, por lo que, más del 80% de su herencia queda en manos de los remanentes de su linaje, siendo su ultimo heredero una persona quien cualquiera diría que es cualquier cosa menos alguien que tiene en sus arcas la economía de medio Argentina, _**Joaquín Carranza**_.
+Se dice que, en un momento destinado de la historia del país, el 70% del capital estaba distribuido en esta familia. Siendo esta riqueza lo suficiente para mantener a la nación por generaciones, en 2007 Luis fallece debido a un tumor canceroso en su sistema nervioso, por lo que, más del 80% de su herencia queda en manos de los remanentes de su linaje, siendo su ultimo heredero una persona quien cualquiera diría que es cualquier cosa menos alguien que tiene en sus arcas la economía de medio Argentina, _**Joaquín Carranza**_ (1994, 10 de agosto).
 
 ### 07 de enero del 2011
 
