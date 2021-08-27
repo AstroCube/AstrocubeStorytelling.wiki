@@ -4,7 +4,7 @@ Tras la inauguración del **_Proyecto Astrocube_**, se decidió poner en marcha 
 
 ### Andrés Martínez
 
-Hombre, 27 años, nació el 7 julio de 1994, tez morena clara, de un metro setenta, origen colombiano, soltero. Se formó como astronauta en el entrenamiento E.S.A en Estados Unidos, fue el aspirante más joven y reconocido de su clase, en 20 tripulo el primer ejercicio espacial en la historia de Colombia. Ha participado en siete misiones espaciales de carácter científico en Rusia, y dos misiones de reconocimiento para RESDAL (Red de Seguridad y Defensa de América Latina) Información Clasificada, al ser un hombre tan joven e inquebrantable, se le ha apodado Perseo.
+Hombre, 29 años, nació el 7 julio de 1991, tez morena clara, de un metro setenta, origen colombiano, soltero. Se formó como astronauta en el entrenamiento E.S.A en Estados Unidos, fue el aspirante más joven y reconocido de su clase, en 20 tripulo el primer ejercicio espacial en la historia de Colombia. Ha participado en siete misiones espaciales de carácter científico en Rusia, y dos misiones de reconocimiento para RESDAL (Red de Seguridad y Defensa de América Latina) Información Clasificada, al ser un hombre tan joven e inquebrantable, se le ha apodado Perseo.
 
 Es por eso que los países de la Unión Europea y Organizaciones privadas de todo el mundo, colaboraron para crear la institución espacial más grande de la tierra, mejor conocida como _PixelJam_. Esto con el único fin de enviar al Astronauta más capacitado y con la última tecnología de la época, para la misión clasificada _**"Project Astrocube"**_. ¿Su objetivo?, recabar información, y verificar si realmente la desaparición de este sistema de estrellas puede representar una amenaza para la humanidad.
 
