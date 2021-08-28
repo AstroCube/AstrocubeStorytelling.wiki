@@ -14,6 +14,7 @@
 * [Movimiento empresarial](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Movimiento-Empresarial)
 * [El día 0](https://github.com/AstroCube/AstrocubeStorytelling/wiki/El-d%C3%ADa-0)
 * [National Trends](https://github.com/AstroCube/AstrocubeStorytelling/wiki/National-Trends)
+* [Fuerza: Andrés Martinez](https://github.com/AstroCube/AstrocubeStorytelling/wiki/Fuerza:-Andr%C3%A9s-Martinez)
 
 ### Centauri's Handbook
 
